@@ -1,0 +1,11 @@
+{
+  "/api/auth/[...nextauth]/route": "app/api/auth/[...nextauth]/route.js",
+  "/api/stats/route": "app/api/stats/route.js",
+  "/dashboard/page": "app/dashboard/page.js",
+  "/login/page": "app/login/page.js",
+  "/go/[slug]/page": "app/go/[slug]/page.js",
+  "/api/link/[slug]/route": "app/api/link/[slug]/route.js",
+  "/api/link/create/route": "app/api/link/create/route.js",
+  "/page": "app/page.js",
+  "/dashboard/links/page": "app/dashboard/links/page.js"
+}
